@@ -1,0 +1,34 @@
+{
+  "benchmark_date": "2026-04-14",
+  "status": "historical_single_clip",
+  "note": "Single 9.84s synthetic SAPI TTS clip replayed at real-time 100ms chunks. Historical reference only — re-run with diverse multi-turn real-world audio and WER scoring for current production comparisons.",
+  "prompt": "Tell me about a time you handled a difficult production incident. What tradeoffs did you consider. How did you communicate with stakeholders.",
+  "audio_duration_s": 9.84,
+  "results": [
+    {
+      "provider": "Speechmatics RT v2 (enhanced)",
+      "first_partial_ms": 1644,
+      "partial_cadence_ms": 375,
+      "total_partials": 24,
+      "final_latency_ms": 1495,
+      "full_transcript_captured": true
+    },
+    {
+      "provider": "Deepgram Nova-3",
+      "first_partial_ms": 1325,
+      "partial_cadence_ms": 1097,
+      "total_partials": 7,
+      "final_latency_ms": 877,
+      "full_transcript_captured": true
+    },
+    {
+      "provider": "AssemblyAI v3 (u3-rt-pro)",
+      "first_partial_ms": 1043,
+      "partial_cadence_ms": 3281,
+      "total_partials": 3,
+      "final_latency_ms": null,
+      "full_transcript_captured": false,
+      "fidelity_note": "Dropped final sentence inside 30s test window (turn-boundary design)."
+    }
+  ]
+}
